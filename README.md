@@ -2,4 +2,4 @@
 Napp is a simple clicker written in Kotlin using Jetpack Compose.
 
 ## Screenshots
-![alt Preview](preview.png)
+<img src="preview.png" alt="Preview" height="250">
